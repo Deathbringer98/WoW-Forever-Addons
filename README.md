@@ -1,6 +1,6 @@
 # WoW Forever Addons
 
-A growing collection of addons by **Deathbringer98** for WoW Forever, covering questing help, profession leveling, a class-filtered loot atlas, inventory convenience, easy healing, animated portraits, map customization, dungeon maps, rare alerts, spell suggestions, talent guidance, a minimap button for every addon, and in-game games, including a mech battle you can play against bots or other players. Free and open source under the [GPL-3.0](LICENSE) (Loot Atlas under GPL-2.0).
+A growing collection of addons by **Deathbringer98** for WoW Forever, covering questing help, a free 1 to 60 leveling guide, profession leveling, a class-filtered loot atlas, inventory convenience, easy healing, animated portraits, map customization, dungeon maps, rare alerts, spell suggestions, talent guidance, a minimap button for every addon, and in-game games, including a mech battle you can play against bots or other players. Free and open source under the [GPL-3.0](LICENSE) (Loot Atlas under GPL-2.0, Leveling Guide under CC BY-NC-SA 4.0).
 
 ## My own spin on familiar addons
 
@@ -18,9 +18,10 @@ Download individual addons below, or use **Code > Download ZIP** to get the whol
 | **Casty** | Suggests the next spell to cast with a glowing box, for every class, and switches between PvE and PvP on its own. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/Casty-1.0.0.zip) |
 | **DungeonGuide** | Maps of every dungeon and raid with every boss marked on them. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/DungeonGuide-1.0.0.zip) |
 | **Easy Heals** | Click-to-heal frames made for new healers: click a name to heal it, with a key that shows every click. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/EasyHeals-1.0.0.zip) |
-| **Forever Addon Hub** | One minimap button that fans out a ring of buttons for every addon in this collection, and tucks every other minimap button into it so your minimap stays clean. | 1.2.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverAddonHub-1.2.0.zip) |
+| **Forever Addon Hub** | One minimap button that fans out a ring of buttons for every addon in this collection, and tucks every other minimap button into it so your minimap stays clean. | 1.3.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverAddonHub-1.3.0.zip) |
 | **ForeverOneBag** | Combines your backpack and equipped bags into one inventory window. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverOneBag.zip) |
 | **Gnomish Grudge Match** | Gnomes against goblins: build a battle mech from salvage, then watch it fight with real 3D mechs. Play bots, challenge other players, and let your group or guild watch. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/GnomishGrudgeMatch-1.0.0.zip) |
+| **Leveling Guide** | A free step-by-step leveling route from 1 to 60 for every race and class, with a 3D compass arrow to every step. Built for Forever: new zones, new quests and new dungeons. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LevelingGuide-1.0.0.zip) |
 | **Living Portraits** | Replaces flat unit frame portraits with live, animated 3D heads in the style of Warcraft III. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LivingPortraits-1.0.0.zip) |
 | **Loot Atlas** | What every dungeon boss, raid boss, world boss and rare drops, filtered for your class, with item search and map pins for over 350 world rares. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LootAtlas-1.0.0.zip) |
 | **Profession Guide** | Level every profession from 1 to 300: what to craft at each skill, the materials you need, and which mobs to farm them from, with map waypoints. | 1.0.1 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ProfessionGuide-1.0.1.zip) |
@@ -112,7 +113,7 @@ All your addons from this collection, one click away on the minimap.
 
 It is a separate small addon, so you get the buttons without installing any of the games.
 
-**Version 1.2.0:** adds buttons for Profession Guide and Loot Atlas, and right-click on Warcraft Tetris opens versus mode. Version 1.1.0 tucked every addon's own minimap button into the hub ring, with a second, wider ring when there are lots of buttons. Tested in game.
+**Version 1.3.0:** adds the Leveling Guide button. Version 1.2.0 added buttons for Profession Guide and Loot Atlas, and right-click on Warcraft Tetris opens versus mode. Version 1.1.0 tucked every addon's own minimap button into the hub ring, with a second, wider ring when there are lots of buttons. Tested in game.
 
 ---
 
@@ -143,6 +144,25 @@ Gnomeregan Tinkers against Venture Co. Goblins. Build a battle mech from salvage
 **Open it:** click the gizmo on the minimap, pick it from the minimap addon menu, or type `/grudge`. Right-click the minimap button for a quick fight against a bot.
 
 Bot matches have been played in game. Player matches and spectating pass automated mock checks; **in-game validation of those is still pending**.
+
+---
+
+### Leveling Guide
+
+A free step-by-step leveling route from level 1 to 60 for every race and class, including the Skyborne. It tells you which quest to take, where to go and what to do next, and it moves on by itself as you play.
+
+- **It follows you:** log in and it is already on the right guide for your race and level. Steps tick themselves off as you accept quests, finish objectives, hand in and level up, and the next chapter loads by itself.
+- **3D compass arrow:** a 3D arrow points to the step and shows the distance. It swings and settles like a compass needle, and turns green when you are heading the right way. When the step is on the other continent it leads you to the right zeppelin or boat and names it.
+- **A clean window:** the card shows who to talk to and what to kill or collect with your live count, the zone and coordinates, things to do along the way, and what comes next.
+- **Does the clicking:** it accepts and hands in the quests of the current step when you talk to the NPC. It never picks a reward for you, and holding Shift lets you do it yourself. It also sets the game's map waypoint.
+- **Built for Forever:** over 600 of its quests are new in Forever. It covers Zephras Isle, Riverglades and Shen'dralas, has a Mount Hyjal chapter, names the nearest flight point for each chapter from the game's own flight table, and paces chapters with the game's own quest XP table.
+- **When quests run out:** the level step suggests dungeons for your level, with Forever's nine new dungeons and their entrances first.
+
+**Open it:** it shows by itself. Click the map button on the minimap or type `/lg` to show or hide it, and click **Guides** (or `/lg guides`) for the guide list and settings. `/lg skip`, `/lg undo` and `/lg debug` are there too.
+
+**What to expect:** levels 1 to about 22 follow a proven speed-leveling route for each starting zone. From there to 60 the chapters are planned by the addon from quest data: solo quests only, no elites. Past level 47 solo quests thin out, so some levels are "Reach level N" with dungeon suggestions. Mount Hyjal works as a checklist, because nobody has recorded its quest givers yet.
+
+**Data and license:** The order of quests and the map points for levels 1 to about 22 are adapted from the free WoW Forever guides in [RXPGuides](https://github.com/RestedXP/RXPGuides) by RestedXP (CC BY-NC-SA 4.0). Only the route was kept: all step text was rewritten and is built by the addon, and the engine and window are new. This addon is not made or endorsed by RestedXP. Because of that, **Leveling Guide is released under CC BY-NC-SA 4.0** (its download includes the license text), unlike the rest of this collection: it is free and may not be sold. Quest, NPC and item data come from QuestieDB (GPL-3.0); flight points, XP and maps come from Forever client tables via wago.tools. Played in game for the window, the arrow and the zeppelin routing; the full 1 to 60 route has only been run by an automated test bot.
 
 ---
 
@@ -396,7 +416,7 @@ This README is the index for the addons currently available in this repository. 
 
 ## License
 
-Every addon in this collection is free software under the **GNU General Public License v3.0** (GPL-3.0), except **Loot Atlas**, which is under GPL-2.0 (see below). The full text is in [`LICENSE`](LICENSE).
+Every addon in this collection is free software under the **GNU General Public License v3.0** (GPL-3.0), except **Loot Atlas**, which is under GPL-2.0, and **Leveling Guide**, which is under CC BY-NC-SA 4.0 (see below). The full text is in [`LICENSE`](LICENSE).
 
 Copyright (C) 2026 Matthew Menchinton ([Deathbringer98](https://github.com/Deathbringer98)), CircuitSpecter Studio.
 
@@ -410,8 +430,9 @@ Parts made by others keep their own credits and terms:
 
 - **QuestiePlus** is built on [Questie](https://github.com/Questie/Questie), and its download includes the unchanged [QuestieDB](https://github.com/Questie/QuestieDB), both by the Questie team under GPL-3.0. The Questie team asks forks not to use the Questie logo, so QuestiePlus has its own. Libraries in its `Libs` folder keep their own licenses.
 - **BetterWorldMap / Gatherer**, **DungeonGuide** and **Rare Alert** use spawn data from [CMaNGOS classic-db](https://github.com/cmangos/classic-db) (GPL-3.0).
+- **Leveling Guide** adapts the level 1 to 22 route from [RXPGuides](https://github.com/RestedXP/RXPGuides) by RestedXP (CC BY-NC-SA 4.0), so Leveling Guide itself is released under **CC BY-NC-SA 4.0**: share it and change it freely with credit, under the same license, but do not sell it. Its download includes the license text.
 - **Loot Atlas** uses loot tables from [AtlasLootClassic](https://github.com/Hoizame/AtlasLootClassic) by Hoizame and contributors (GPL-2.0), so Loot Atlas itself is released under **GPL-2.0**; its download includes the license text as `LICENSE-GPL2.txt`.
-- **Profession Guide** and **Loot Atlas** use mob levels and spawn points from [QuestieDB](https://github.com/Questie/QuestieDB) (GPL-3.0).
+- **Profession Guide**, **Loot Atlas** and **Leveling Guide** use quest data, mob levels and spawn points from [QuestieDB](https://github.com/Questie/QuestieDB) (GPL-3.0).
 - **TalentSuggester** uses talent data and builds from [talentsforever.com](https://talentsforever.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which requires keeping that credit.
 - Game data read from the WoW Forever client (via [wago.tools](https://wago.tools)) belongs to Blizzard Entertainment.
 
