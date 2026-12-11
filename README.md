@@ -1,12 +1,12 @@
 # WoW Forever Addons
 
-A growing collection of addons by **Deathbringer98** for WoW Forever, covering questing help, a free 1 to 60 leveling guide, profession leveling, a class-filtered loot atlas, inventory convenience, easy healing, animated portraits, map customization, dungeon maps, rare alerts, spell suggestions, talent guidance, a minimap button for every addon, and in-game games, including a mech battle you can play against bots or other players. Free and open source under the [GPL-3.0](LICENSE) (Loot Atlas under GPL-2.0, Leveling Guide under CC BY-NC-SA 4.0).
+A growing collection of addons by **Deathbringer98** for WoW Forever, covering questing help, a free 1 to 60 leveling guide, profession leveling, a class-filtered loot atlas, layer hopping, inventory convenience, easy healing, animated portraits, map customization, dungeon maps, rare alerts, spell suggestions, talent guidance, a minimap button for every addon, and in-game games, including a mech battle you can play against bots or other players. Free and open source under the [GPL-3.0](LICENSE) (Loot Atlas under GPL-2.0, Leveling Guide under CC BY-NC-SA 4.0).
 
 ## My own spin on familiar addons
 
 Many of these addons cover ideas that already exist in one form or another: quest helpers, click-to-heal frames, rare alerts, rotation helpers, minimap skins and so on. These are my own takes on those ideas, made for WoW Forever, and in some ways I have tried to improve on them, for example with clickable buttons instead of chat commands, settings anyone can find, and help built in for new players.
 
-Except for QuestiePlus, they are written from scratch rather than copied from those addons. QuestiePlus is the one direct fork: it is built on Questie's code, with fixes and new features added, and it credits the Questie team.
+Except for QuestiePlus and Layer Leap, they are written from scratch rather than copied from those addons. Layer Leap is my own window and buttons on top of the open-source VoidLayer layer engine, which it credits. QuestiePlus is the one direct fork: it is built on Questie's code, with fixes and new features added, and it credits the Questie team.
 
 ## Addons and downloads
 
@@ -18,9 +18,10 @@ Download individual addons below, or use **Code > Download ZIP** to get the whol
 | **Casty** | Suggests the next spell to cast with a glowing box, for every class, and switches between PvE and PvP on its own. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/Casty-1.0.0.zip) |
 | **DungeonGuide** | Maps of every dungeon and raid with every boss marked on them. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/DungeonGuide-1.0.0.zip) |
 | **Easy Heals** | Click-to-heal frames made for new healers: click a name to heal it, with a key that shows every click. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/EasyHeals-1.0.0.zip) |
-| **Forever Addon Hub** | One minimap button that fans out a ring of buttons for every addon in this collection, and tucks every other minimap button into it so your minimap stays clean. | 1.3.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverAddonHub-1.3.0.zip) |
+| **Forever Addon Hub** | One minimap button that fans out a ring of buttons for every addon in this collection, and tucks every other minimap button into it so your minimap stays clean. | 1.4.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverAddonHub-1.4.0.zip) |
 | **ForeverOneBag** | Combines your backpack and equipped bags into one inventory window. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/ForeverOneBag.zip) |
 | **Gnomish Grudge Match** | Gnomes against goblins: build a battle mech from salvage, then watch it fight with real 3D mechs. Play bots, challenge other players, and let your group or guild watch. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/GnomishGrudgeMatch-1.0.0.zip) |
+| **Layer Leap** | Shows which layer you are on and hops you to another one with a click. Built on the VoidLayer engine, so it works with VoidLayer players too. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LayerLeap-1.0.0.zip) |
 | **Leveling Guide** | A free step-by-step leveling route from 1 to 60 for every race and class, with a 3D compass arrow to every step. Built for Forever: new zones, new quests and new dungeons. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LevelingGuide-1.0.0.zip) |
 | **Living Portraits** | Replaces flat unit frame portraits with live, animated 3D heads in the style of Warcraft III. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LivingPortraits-1.0.0.zip) |
 | **Loot Atlas** | What every dungeon boss, raid boss, world boss and rare drops, filtered for your class, with item search and map pins for over 350 world rares. | 1.0.0 | [Download](https://github.com/Deathbringer98/WoW-Forever-Addons/raw/refs/heads/main/LootAtlas-1.0.0.zip) |
@@ -113,7 +114,7 @@ All your addons from this collection, one click away on the minimap.
 
 It is a separate small addon, so you get the buttons without installing any of the games.
 
-**Version 1.3.0:** adds the Leveling Guide button. Version 1.2.0 added buttons for Profession Guide and Loot Atlas, and right-click on Warcraft Tetris opens versus mode. Version 1.1.0 tucked every addon's own minimap button into the hub ring, with a second, wider ring when there are lots of buttons. Tested in game.
+**Version 1.4.0:** adds the Layer Leap button (not yet tested in game). Version 1.3.0 added the Leveling Guide button. Version 1.2.0 added buttons for Profession Guide and Loot Atlas, and right-click on Warcraft Tetris opens versus mode. Version 1.1.0 tucked every addon's own minimap button into the hub ring, with a second, wider ring when there are lots of buttons. Versions up to 1.3.0 tested in game.
 
 ---
 
@@ -144,6 +145,24 @@ Gnomeregan Tinkers against Venture Co. Goblins. Build a battle mech from salvage
 **Open it:** click the gizmo on the minimap, pick it from the minimap addon menu, or type `/grudge`. Right-click the minimap button for a quick fight against a bot.
 
 Bot matches have been played in game. Player matches and spectating pass automated mock checks; **in-game validation of those is still pending**.
+
+---
+
+### Layer Leap
+
+See which layer you are on and hop to another one with a click.
+
+WoW Forever has no button for changing layer. The game moves you when you join a group whose leader is on another layer of your zone, so Layer Leap finds a player on another layer, asks them for an invite, accepts it for you, checks that the game moved you, and leaves the group again.
+
+- **One click:** press **Hop to another layer** in the window, or right-click the minimap button.
+- **Pick a layer:** the window lists the other layers of your zone that someone can bring you to, each with its own Hop button. **Look again** asks the zone again.
+- **Help others hop:** on by default. When a player on your layer asks, you send them a quick group invite, only while you are solo, out of combat and outside dungeons. Hops only work because people leave this on; untick it in the window to turn it off.
+- **Rares on other layers:** when another player finds a rare on a different layer of your zone, a pop-up offers to hop there. It can be turned off in the window.
+- **Limits:** one hop every 2 minutes, and not in combat, in a group or in a dungeon. A hop needs another player on a different layer of your zone who runs Layer Leap or a Void addon, so a quiet zone may have nobody to bring you over.
+
+**Open it:** click the blue blink icon on the minimap, pick it from the minimap addon menu, or type `/leap`. Other commands: `/leap hop`, `/leap layers`, `/leap host`, `/leap net`.
+
+**Credits and license:** The layer engine (the `Engine` folder: finding players, the hop itself, layer names) was written by Vede for [VoidLayer](https://github.com/bughatti/voidlayer) and is used under the MIT license; the download includes its license text as `Engine/LICENSE-VoidLayer.txt`. One change was made to it: the wait between hops is 2 minutes instead of 5. The window, minimap button and commands are mine, under GPL-3.0. Layer Leap is not made or supported by the VoidLayer author, and it joins the same player network, so Layer Leap and VoidLayer players can help each other hop. Hopping is tested in game; the shorter 2 minute wait is not yet.
 
 ---
 
@@ -430,6 +449,7 @@ Parts made by others keep their own credits and terms:
 
 - **QuestiePlus** is built on [Questie](https://github.com/Questie/Questie), and its download includes the unchanged [QuestieDB](https://github.com/Questie/QuestieDB), both by the Questie team under GPL-3.0. The Questie team asks forks not to use the Questie logo, so QuestiePlus has its own. Libraries in its `Libs` folder keep their own licenses.
 - **BetterWorldMap / Gatherer**, **DungeonGuide** and **Rare Alert** use spawn data from [CMaNGOS classic-db](https://github.com/cmangos/classic-db) (GPL-3.0).
+- **Layer Leap** includes the layer engine from [VoidLayer](https://github.com/bughatti/voidlayer) by Vede (MIT license, Copyright (c) 2026 Vede), with one change: the wait between hops is 2 minutes instead of 5. Its download includes the MIT license text, which must stay with those files.
 - **Leveling Guide** adapts the level 1 to 22 route from [RXPGuides](https://github.com/RestedXP/RXPGuides) by RestedXP (CC BY-NC-SA 4.0), so Leveling Guide itself is released under **CC BY-NC-SA 4.0**: share it and change it freely with credit, under the same license, but do not sell it. Its download includes the license text.
 - **Loot Atlas** uses loot tables from [AtlasLootClassic](https://github.com/Hoizame/AtlasLootClassic) by Hoizame and contributors (GPL-2.0), so Loot Atlas itself is released under **GPL-2.0**; its download includes the license text as `LICENSE-GPL2.txt`.
 - **Profession Guide**, **Loot Atlas** and **Leveling Guide** use quest data, mob levels and spawn points from [QuestieDB](https://github.com/Questie/QuestieDB) (GPL-3.0).
